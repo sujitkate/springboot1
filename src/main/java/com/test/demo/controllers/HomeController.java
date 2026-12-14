@@ -18,4 +18,8 @@ public class HomeController {
         return "App is working";
     }
     
+    @GetMapping("/test2")
+    public String getPushToGit2(){
+        return "Latest End Point";
+    }
 }
