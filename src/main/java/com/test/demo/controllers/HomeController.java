@@ -12,4 +12,10 @@ public class HomeController {
     public String getFun(){
         return "App is working";
     }
+
+    @GetMapping("/test1")
+    public String getPushToGit(){
+        return "App is working";
+    }
+    
 }
