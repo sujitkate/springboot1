@@ -33,5 +33,10 @@ public class HomeController {
         return "test 5-pulling log";
     }
     
+    @GetMapping("/test5")
+    public String getPushToGit6(){
+        return "test 6-pulling log";
+    }
+    
 
 }
