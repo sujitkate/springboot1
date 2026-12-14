@@ -22,4 +22,16 @@ public class HomeController {
     public String getPushToGit2(){
         return "Latest End Point";
     }
+
+        @GetMapping("/test3")
+    public String getPushToGit4(){
+        return "test 3";
+    }
+
+    @GetMapping("/test4")
+    public String getPushToGit5(){
+        return "test 5-pulling log";
+    }
+    
+
 }
